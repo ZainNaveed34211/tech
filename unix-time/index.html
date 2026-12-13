@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser."><meta name="theme-color" content="#080c14"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="https://tech.kluzar.com/unix-time/"><link rel="manifest" href="/manifest.json"><!-- Kluzar Brand Assets --><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="1024x1024" href="/favicon.png"><link rel="apple-touch-icon" sizes="1024x1024" href="/favicon.png"><!-- Open Graph / SEO Preview --><meta property="og:type" content="website"><meta property="og:site_name" content="Kluzar Tech Tools"><meta property="og:title" content="Convert From Unix Timestamp — Epoch Converter to Date &amp; Back | Kluzar"><meta property="og:description" content="Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser."><meta property="og:url" content="https://tech.kluzar.com/unix-time/"><meta property="og:image" content="https://tech.kluzar.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Unix Timestamp Converter","applicationCategory":"UtilityApplication","operatingSystem":"Any","url":"https://tech.kluzar.com/unix-time/","description":"Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser.","publisher":{"@type":"Organization","name":"Kluzar","url":"https://kluzar.com"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the current Unix timestamp?","acceptedAnswer":{"@type":"Answer","text":"The tool fills in the current timestamp when the page loads, so you can read it without typing anything. The live counter at the top of the page also ticks every second, with a copy button."}},{"@type":"Question","name":"How do I convert a Unix timestamp to a date?","acceptedAnswer":{"@type":"Answer","text":"Paste the timestamp into the Timestamp box and click Convert timestamp. A 10-digit value is read as seconds and a 13-digit value as milliseconds, and the matching date is shown in ISO format (UTC) with both unit forms."}},{"@type":"Question","name":"How do I convert a date to a Unix timestamp?","acceptedAnswer":{"@type":"Answer","text":"Pick the date and time in the Date and time box and click Convert date. The result shows the timestamp in seconds and milliseconds for that moment."}},{"@type":"Question","name":"What is epoch time?","acceptedAnswer":{"@type":"Answer","text":"Epoch time is another name for a Unix timestamp: the number of seconds since the Unix epoch, 1 January 1970, 00:00:00 UTC. Unix time, Linux time, and POSIX time all mean the same count."}},{"@type":"Question","name":"How do I get the current Unix timestamp in Linux?","acceptedAnswer":{"@type":"Answer","text":"Run date +%s in a terminal to print the current timestamp in seconds. To convert a timestamp back to a date on Linux, run date -u -d @1700000000, replacing the number with your value."}},{"@type":"Question","name":"Why is my converted date a few hours off?","acceptedAnswer":{"@type":"Answer","text":"A timestamp is always in UTC. The date you pick in the date box is read in your local timezone, so the converted value can differ by your timezone offset. The ISO result in the output is in UTC."}},{"@type":"Question","name":"What is the difference between seconds and milliseconds?","acceptedAnswer":{"@type":"Answer","text":"Seconds count whole seconds since 1970 and fit in 10 digits. Milliseconds count thousandths of a second and fit in 13 digits. JavaScript’s Date.now() returns milliseconds, while most server languages return seconds."}},{"@type":"Question","name":"Can I convert a date before 1970?","acceptedAnswer":{"@type":"Answer","text":"Dates before 1 January 1970 have negative timestamps. The tool accepts negative numbers and converts them the same way."}}]}</script><title>Convert From Unix Timestamp — Epoch Converter to Date &amp; Back | Kluzar</title><!-- Theme Init Script (Prevents Flash on Page Load) --><script>
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser."><meta name="theme-color" content="#080c14"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><link rel="canonical" href="https://tech.kluzar.com/unix-time/"><link rel="manifest" href="/manifest.json"><!-- Kluzar Brand Assets --><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="1024x1024" href="/favicon.png"><link rel="apple-touch-icon" sizes="1024x1024" href="/favicon.png"><!-- Open Graph / SEO Preview --><meta property="og:type" content="website"><meta property="og:site_name" content="Kluzar Tech Tools"><meta property="og:title" content="Convert From Unix Timestamp — Epoch Converter to Date &amp; Back | Kluzar"><meta property="og:description" content="Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser."><meta property="og:url" content="https://tech.kluzar.com/unix-time/"><meta property="og:image" content="https://tech.kluzar.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Unix Timestamp Converter","applicationCategory":"UtilityApplication","operatingSystem":"Any","url":"https://tech.kluzar.com/unix-time/","description":"Convert from Unix timestamp to a readable date instantly — free epoch converter for seconds and milliseconds, UTC and local time, no signup. Runs in your browser.","publisher":{"@type":"Organization","name":"Kluzar","url":"https://kluzar.com"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the current Unix timestamp?","acceptedAnswer":{"@type":"Answer","text":"The tool fills in the current timestamp when the page loads, so you can read it without typing anything. The live counter at the top of the page also ticks every second, with a copy button."}},{"@type":"Question","name":"How do I convert a Unix timestamp to a date?","acceptedAnswer":{"@type":"Answer","text":"Paste the timestamp into the Timestamp box and and the date appears instantly. A 10-digit value is read as seconds and a 13-digit value as milliseconds, and the matching date is shown in ISO format (UTC) with both unit forms."}},{"@type":"Question","name":"How do I convert a date to a Unix timestamp?","acceptedAnswer":{"@type":"Answer","text":"Pick the date and time in the Date and time box and the timestamp appears instantly. The result shows the timestamp in seconds and milliseconds for that moment."}},{"@type":"Question","name":"What is epoch time?","acceptedAnswer":{"@type":"Answer","text":"Epoch time is another name for a Unix timestamp: the number of seconds since the Unix epoch, 1 January 1970, 00:00:00 UTC. Unix time, Linux time, and POSIX time all mean the same count."}},{"@type":"Question","name":"How do I get the current Unix timestamp in Linux?","acceptedAnswer":{"@type":"Answer","text":"Run date +%s in a terminal to print the current timestamp in seconds. To convert a timestamp back to a date on Linux, run date -u -d @1700000000, replacing the number with your value."}},{"@type":"Question","name":"Why is my converted date a few hours off?","acceptedAnswer":{"@type":"Answer","text":"A timestamp is always in UTC. The date you pick in the date box is read in your local timezone, so the converted value can differ by your timezone offset. The ISO result in the output is in UTC."}},{"@type":"Question","name":"What is the difference between seconds and milliseconds?","acceptedAnswer":{"@type":"Answer","text":"Seconds count whole seconds since 1970 and fit in 10 digits. Milliseconds count thousandths of a second and fit in 13 digits. JavaScript’s Date.now() returns milliseconds, while most server languages return seconds."}},{"@type":"Question","name":"Can I convert a date before 1970?","acceptedAnswer":{"@type":"Answer","text":"Dates before 1 January 1970 have negative timestamps. The tool accepts negative numbers and converts them the same way."}}]}</script><title>Convert From Unix Timestamp — Epoch Converter to Date &amp; Back | Kluzar</title><!-- Theme Init Script (Prevents Flash on Page Load) --><script>
 			let savedTheme = null;
 			try { savedTheme = localStorage.getItem('theme'); } catch {}
 			const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -17,7 +17,88 @@
 		</script><!-- Google Auto Ads --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050978093233454" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/Layout.BeDqecDj.css"><meta name="monetag" content="a3b8958945ff8b22d2568343cb2e8e85">
 <script>(function(s){s.dataset.zone='12453731',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 <script>(function(s){s.dataset.zone='12453733',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kluzar Tech Tools","item":"https://tech.kluzar.com/"},{"@type":"ListItem","position":2,"name":"Convert From Unix Timestamp","item":"https://tech.kluzar.com/unix-time/"}]}</script></head><body class="bg-[#edf3f4] dark:bg-[#090d14] text-slate-800 dark:text-slate-100 min-h-screen flex flex-col selection:bg-cyan-500 selection:text-slate-950 antialiased overflow-x-hidden transition-colors duration-300"><!-- Header Navbar --><header class="sticky top-0 z-50 backdrop-blur-xl bg-white/75 dark:bg-[#090d14]/82 border-b border-slate-200/80 dark:border-white/[0.08] px-4 md:px-8 py-3 transition-colors"><div class="max-w-7xl mx-auto flex items-center justify-between"><!-- Logo Area --><a href="/" class="flex items-center gap-3 group"><img id="headerLogo" src="/logo-dark.png" alt="Kluzar Logo" class="h-10 w-auto object-contain dark:brightness-125 group-hover:scale-105 transition-all"></a><!-- Navigation Links & Theme Toggle --><div class="flex items-center gap-4 md:gap-6 text-sm font-medium"><nav class="hidden md:flex items-center gap-6 text-slate-600 dark:text-slate-400"><a href="/" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">All Tools</a><a href="https://support.kluzar.com" target="_blank" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">Support</a><a href="https://contact.kluzar.com" target="_blank" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">Contact</a></nav><button id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden rounded-xl border border-slate-300 dark:border-white/10 bg-slate-100 dark:bg-slate-900 px-3 py-2 text-sm font-bold">Menu</button><!-- Mode Toggle Button (Sun/Moon) --><button id="themeToggleBtn" type="button" aria-label="Toggle Theme" class="p-2.5 rounded-xl bg-slate-200 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:text-cyan-500 dark:hover:text-cyan-400 border border-slate-300 dark:border-white/10 transition-all cursor-pointer shadow-sm"><!-- Sun Icon (Shows in Dark Mode) --><svg id="sunIcon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg><!-- Moon Icon (Shows in Light Mode) --><svg id="moonIcon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg></button></div></div><nav id="mobileMenu" class="hidden md:hidden max-w-7xl mx-auto px-1 pt-3 pb-1 text-sm font-semibold text-slate-700 dark:text-slate-300"><div class="grid grid-cols-3 gap-2"><a href="/" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">All Tools</a><a href="https://support.kluzar.com" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">Support</a><a href="https://contact.kluzar.com" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">Contact</a></div></nav></header><!-- Main View Slot --><main class="flex-grow max-w-[1280px] w-full mx-auto px-4 md:px-6 py-5 md:py-8"><section class="max-w-4xl mx-auto py-8"><h1 class="text-3xl md:text-5xl font-black mb-3">Convert From Unix Timestamp</h1><div style="text-align:center;max-width:100%;overflow:hidden;margin:16px auto"><script>atOptions = {'key' : 'd71fabfb23c8b56dcb01f3c142012e37','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/d71fabfb23c8b56dcb01f3c142012e37"></script></div><p class="text-slate-600 dark:text-slate-400 mb-6">Epoch converter: convert from a Unix timestamp in seconds or milliseconds to a readable date, and back again.</p><div class="panel p-4 md:p-5 mb-4 flex flex-wrap items-center gap-3"><span class="text-sm font-bold">Current Unix timestamp</span><span id="klzEpochNow" class="font-mono text-lg text-cyan-600 dark:text-cyan-300">—</span><button id="klzEpochCopy" type="button" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold">Copy</button><span id="klzEpochCopied" class="text-sm text-slate-500" aria-live="polite"></span></div><div class="panel p-4 md:p-6"><div class="grid md:grid-cols-2 gap-4"><div><label class="block text-sm font-bold mb-2" for="epochInput">Timestamp</label><input id="epochInput" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="e.g. 1700000000" class="w-full rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-950 px-4 py-3 font-mono"><div style="display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap"><label class="text-sm font-bold" for="klzUnit">Unit</label><select id="klzUnit" class="rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-950 px-3 py-2 text-sm"><option value="auto" selected>Auto-detect</option><option value="s">Seconds</option><option value="ms">Milliseconds</option><option value="us">Microseconds</option><option value="ns">Nanoseconds</option></select><span id="klzUnitHint" class="text-sm text-slate-500" aria-live="polite"></span></div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px" role="group" aria-label="Example timestamps"><button type="button" data-klz-preset="now" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold">Now</button><button type="button" data-klz-preset="0" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold font-mono">0</button><button type="button" data-klz-preset="1000000000" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold font-mono">1000000000</button><button type="button" data-klz-preset="1700000000" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold font-mono">1700000000</button><button type="button" data-klz-preset="2147483647" class="rounded-lg border border-slate-300 dark:border-white/15 px-3 py-1.5 text-sm font-bold font-mono">2147483647</button></div><button id="convertEpoch" class="mt-3 rounded-lg bg-cyan-600 px-4 py-2.5 font-bold text-white">Convert timestamp</button><p id="klzEpochError" class="text-sm" style="color:#e11d48;margin-top:8px;min-height:20px" aria-live="polite"></p></div><div><label class="block text-sm font-bold mb-2" for="dateInput">Date and time</label><input id="dateInput" type="datetime-local" step="1" class="w-full rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-950 px-4 py-3"><div style="display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap"><label class="text-sm font-bold" for="klzTz">Timezone</label><select id="klzTz" class="rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-950 px-3 py-2 text-sm" style="max-width:100%"></select></div><button id="convertDate" class="mt-3 rounded-lg border border-slate-300 dark:border-white/15 px-4 py-2.5 font-bold">Convert date</button><p id="klzDateError" class="text-sm" style="color:#e11d48;margin-top:8px;min-height:20px" aria-live="polite"></p></div></div><div id="klzSummary" class="sr-only" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"></div><div id="timeOutput" class="mt-5 grid sm:grid-cols-3 gap-3"></div><div style="margin-top:28px;border-top:1px solid rgba(148,163,184,.35);padding-top:20px"><h2 class="text-lg font-bold">Batch converter</h2><p class="text-sm text-slate-600 dark:text-slate-400" style="margin-top:6px">Paste one timestamp per line. Seconds, milliseconds, microseconds and nanoseconds are detected automatically.</p><label class="block text-sm font-bold mb-2" for="klzBatch" style="margin-top:12px">Timestamps, one per line</label><textarea id="klzBatch" rows="5" spellcheck="false" placeholder="1700000000&#10;1700000000000&#10;0" class="w-full rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-950 px-4 py-3 font-mono"></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button id="klzBatchCopy" type="button" class="rounded-lg border border-slate-300 dark:border-white/15 px-4 py-2.5 font-bold">Copy all results</button><button id="klzBatchCsv" type="button" class="rounded-lg border border-slate-300 dark:border-white/15 px-4 py-2.5 font-bold">Download CSV</button><span id="klzBatchMsg" class="text-sm text-slate-500" aria-live="polite" style="align-self:center"></span></div><div id="klzBatchOut" style="margin-top:14px;overflow-x:auto"></div></div></div></section><section class="max-w-4xl mx-auto py-8 border-t border-slate-200/80 dark:border-white/[0.08]"><h2 class="mt-4 text-2xl font-bold">What is a Unix timestamp?</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">A Unix timestamp is the number of seconds that have passed since 1 January 1970, 00:00:00 UTC. It is a single number that represents one exact moment in time, with no timezone or date format attached. Software uses it to store dates, compare times, and schedule events, because comparing two numbers is simpler and less error-prone than comparing date strings.</p><h2 class="mt-10 text-2xl font-bold">Seconds and milliseconds</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Timestamps come in two common sizes. A 10-digit number counts seconds — for example, 1700000000. A 13-digit number counts milliseconds, which are thousandths of a second — for example, 1700000000000. This tool treats a value of 10 digits or fewer as seconds and a longer value as milliseconds, and it shows both forms in the results, along with the ISO date.</p><h2 class="mt-10 text-2xl font-bold">How to use it</h2><ol class="mt-3 list-decimal space-y-2 pl-6 text-slate-600 dark:text-slate-400 leading-relaxed"><li>Paste a timestamp in the Timestamp box and click Convert timestamp to see the date it represents.</li><li>Or pick a date and time in the Date and time box and click Convert date to get the matching timestamp.</li><li>The results show the date in ISO format, the value in seconds, and the value in milliseconds.</li></ol><h2 class="mt-10 text-2xl font-bold">A worked example</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">The timestamp 1700000000 is 14 November 2023, 22:13:20 UTC. In milliseconds the same moment is 1700000000000. If you paste either value into the tool, you get the same date back.</p><h2 class="mt-10 text-2xl font-bold">Unix timestamps in code</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Most languages can produce the current timestamp in one line:</p><pre class="mt-3 overflow-x-auto rounded-lg bg-slate-950 p-4 font-mono text-xs leading-relaxed text-cyan-300">JavaScript: Math.floor(Date.now() / 1000)
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kluzar Tech Tools","item":"https://tech.kluzar.com/"},{"@type":"ListItem","position":2,"name":"Convert From Unix Timestamp","item":"https://tech.kluzar.com/unix-time/"}]}</script></head><body class="bg-[#edf3f4] dark:bg-[#090d14] text-slate-800 dark:text-slate-100 min-h-screen flex flex-col selection:bg-cyan-500 selection:text-slate-950 antialiased overflow-x-hidden transition-colors duration-300"><!-- Header Navbar --><header class="sticky top-0 z-50 backdrop-blur-xl bg-white/75 dark:bg-[#090d14]/82 border-b border-slate-200/80 dark:border-white/[0.08] px-4 md:px-8 py-3 transition-colors"><div class="max-w-7xl mx-auto flex items-center justify-between"><!-- Logo Area --><a href="/" class="flex items-center gap-3 group"><img id="headerLogo" src="/logo-dark.png" alt="Kluzar Logo" class="h-10 w-auto object-contain dark:brightness-125 group-hover:scale-105 transition-all"></a><!-- Navigation Links & Theme Toggle --><div class="flex items-center gap-4 md:gap-6 text-sm font-medium"><nav class="hidden md:flex items-center gap-6 text-slate-600 dark:text-slate-400"><a href="/" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">All Tools</a><a href="https://support.kluzar.com" target="_blank" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">Support</a><a href="https://contact.kluzar.com" target="_blank" class="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors">Contact</a></nav><button id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden rounded-xl border border-slate-300 dark:border-white/10 bg-slate-100 dark:bg-slate-900 px-3 py-2 text-sm font-bold">Menu</button><!-- Mode Toggle Button (Sun/Moon) --><button id="themeToggleBtn" type="button" aria-label="Toggle Theme" class="p-2.5 rounded-xl bg-slate-200 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:text-cyan-500 dark:hover:text-cyan-400 border border-slate-300 dark:border-white/10 transition-all cursor-pointer shadow-sm"><!-- Sun Icon (Shows in Dark Mode) --><svg id="sunIcon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg><!-- Moon Icon (Shows in Light Mode) --><svg id="moonIcon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg></button></div></div><nav id="mobileMenu" class="hidden md:hidden max-w-7xl mx-auto px-1 pt-3 pb-1 text-sm font-semibold text-slate-700 dark:text-slate-300"><div class="grid grid-cols-3 gap-2"><a href="/" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">All Tools</a><a href="https://support.kluzar.com" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">Support</a><a href="https://contact.kluzar.com" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-center">Contact</a></div></nav></header><!-- Main View Slot --><main class="flex-grow max-w-[1280px] w-full mx-auto px-4 md:px-6 py-5 md:py-8"><section class="max-w-4xl mx-auto py-8"><h1 class="text-3xl md:text-5xl font-black mb-3">Convert From Unix Timestamp</h1><div style="text-align:center;max-width:100%;overflow:hidden;margin:16px auto"><script>atOptions = {'key' : 'd71fabfb23c8b56dcb01f3c142012e37','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/d71fabfb23c8b56dcb01f3c142012e37"></script></div><p class="text-slate-600 dark:text-slate-400 mb-6">Epoch converter: convert from a Unix timestamp in seconds or milliseconds to a readable date, and back again.</p><style>
+.klz-tool{--klz-bg:#09090B;--klz-card:#111114;--klz-border:rgba(255,255,255,.08);--klz-text:#E4E4E7;--klz-muted:#A1A1AA;--klz-faint:#71717A;--klz-cyan:#06B6D4;--klz-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;background:var(--klz-bg);color:var(--klz-text);border:1px solid var(--klz-border);border-radius:20px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.35);font-variant-numeric:tabular-nums}
+.klz-tool *{box-sizing:border-box}
+.klz-mono{font-family:var(--klz-mono);font-variant-numeric:tabular-nums}
+.klz-live{display:flex;align-items:center;gap:14px;background:var(--klz-card);border:1px solid var(--klz-border);border-radius:999px;padding:8px 10px 8px 18px;margin-bottom:14px;min-width:0}
+.klz-dot{width:8px;height:8px;border-radius:50%;background:var(--klz-cyan);flex:none;animation:klzPulse 1.6s ease-in-out infinite}
+.klz-dot.klz-paused{animation:none;background:var(--klz-faint)}
+@keyframes klzPulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(6,182,212,.45)}50%{opacity:.55;box-shadow:0 0 0 6px rgba(6,182,212,0)}}
+@media (prefers-reduced-motion:reduce){.klz-dot{animation:none}}
+.klz-live-label{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--klz-muted);white-space:nowrap}
+.klz-live-digits{flex:1;min-width:0;text-align:center;background:none;border:0;color:var(--klz-text);font-family:var(--klz-mono);font-variant-numeric:tabular-nums;font-size:clamp(20px,4.5vw,30px);font-weight:700;letter-spacing:.02em;cursor:pointer;padding:2px 4px;border-radius:10px;overflow:hidden;text-overflow:ellipsis}
+.klz-live-digits:hover{color:#fff}
+.klz-live-actions{display:flex;align-items:center;gap:6px;flex:none}
+.klz-icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;width:34px;height:34px;border-radius:50%;border:1px solid var(--klz-border);background:rgba(255,255,255,.03);color:var(--klz-muted);cursor:pointer;padding:0;flex:none}
+.klz-icon-btn:hover{color:#fff;border-color:rgba(255,255,255,.2)}
+.klz-icon-btn svg{width:15px;height:15px;flex:none}
+.klz-icon-btn.klz-copied{color:var(--klz-cyan);border-color:rgba(6,182,212,.5)}
+.klz-copied-tag{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);background:#164E63;color:#ECFEFF;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap;pointer-events:none;z-index:5}
+.klz-live-copied{font-size:12px;color:var(--klz-cyan);min-width:0}
+.klz-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.klz-field{background:var(--klz-card);border:1px solid var(--klz-border);border-radius:16px;padding:16px;min-width:0}
+.klz-label{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--klz-muted);margin-bottom:10px}
+.klz-input{width:100%;background:#0C0C0F;border:1px solid var(--klz-border);border-radius:12px;color:var(--klz-text);padding:13px 14px;font-size:16px;outline:none;color-scheme:dark}
+.klz-input::placeholder{color:var(--klz-faint)}
+.klz-tool input:focus,.klz-tool select:focus,.klz-tool textarea:focus,.klz-tool button:focus-visible{outline:none;border-color:rgba(6,182,212,.65);box-shadow:0 0 0 3px rgba(6,182,212,.22)}
+.klz-row{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap;min-width:0}
+.klz-row-label{font-size:12px;font-weight:600;color:var(--klz-faint)}
+.klz-select{background:#0C0C0F;border:1px solid var(--klz-border);border-radius:10px;color:var(--klz-text);padding:8px 10px;font-size:13px;max-width:100%;min-width:0;color-scheme:dark}
+.klz-hint{font-size:12px;color:var(--klz-faint)}
+.klz-presets{display:flex;gap:6px;flex-wrap:nowrap;margin-top:12px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.klz-presets::-webkit-scrollbar{display:none}
+.klz-pill{flex:none;background:rgba(255,255,255,.03);border:1px solid var(--klz-border);color:var(--klz-muted);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--klz-mono);font-variant-numeric:tabular-nums}
+.klz-pill:hover{color:#fff;border-color:rgba(255,255,255,.22)}
+.klz-pill:active{color:var(--klz-cyan);border-color:rgba(6,182,212,.55)}
+.klz-error{color:#FB7185;font-size:13px;margin:10px 0 0;min-height:18px}
+.klz-out{margin-top:14px}
+.klz-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.klz-hcard{position:relative;background:var(--klz-card);border:1px solid var(--klz-border);border-radius:16px;padding:14px 42px 14px 14px;min-width:0}
+.klz-hcard .klz-icon-btn{position:absolute;top:10px;right:10px;width:28px;height:28px}
+.klz-out-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--klz-faint)}
+.klz-out-value{font-family:var(--klz-mono);font-variant-numeric:tabular-nums;font-size:13.5px;line-height:1.55;color:var(--klz-text);margin-top:7px;word-break:break-word}
+.klz-rows{margin-top:10px;background:var(--klz-card);border:1px solid var(--klz-border);border-radius:16px;overflow:hidden}
+.klz-orow{display:flex;align-items:center;gap:12px;padding:11px 12px 11px 16px;border-bottom:1px solid rgba(255,255,255,.05);min-width:0}
+.klz-orow:last-child{border-bottom:0}
+.klz-orow:hover{background:rgba(255,255,255,.03)}
+.klz-orow-label{flex:0 0 118px;font-size:12px;font-weight:600;color:var(--klz-muted)}
+.klz-orow-value{flex:1;min-width:0;font-family:var(--klz-mono);font-variant-numeric:tabular-nums;font-size:13px;color:var(--klz-text);word-break:break-word}
+.klz-orow .klz-icon-btn{width:28px;height:28px;border-color:transparent;background:transparent}
+.klz-orow:hover .klz-icon-btn{border-color:var(--klz-border)}
+.klz-section{margin-top:22px;border-top:1px solid var(--klz-border);padding-top:18px}
+.klz-section h2{font-size:15px;font-weight:700;margin:0;color:var(--klz-text)}
+.klz-section p{font-size:13px;color:var(--klz-muted);line-height:1.6;margin:6px 0 0}
+.klz-textarea{width:100%;background:#0C0C0F;border:1px solid var(--klz-border);border-radius:12px;color:var(--klz-text);padding:13px 14px;font-family:var(--klz-mono);font-variant-numeric:tabular-nums;font-size:14px;outline:none;resize:vertical;color-scheme:dark}
+.klz-btn{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.03);border:1px solid var(--klz-border);color:var(--klz-text);border-radius:10px;padding:9px 14px;font-size:13px;font-weight:600;cursor:pointer;position:relative}
+.klz-btn:hover{border-color:rgba(255,255,255,.22);color:#fff}
+.klz-btn.klz-copied{color:var(--klz-cyan);border-color:rgba(6,182,212,.5)}
+.klz-batch-wrap{margin-top:14px;overflow-x:auto;border:1px solid var(--klz-border);border-radius:14px;background:var(--klz-card)}
+.klz-batch-wrap:empty{border:0;background:transparent}
+.klz-batch-table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:560px}
+.klz-batch-table th{text-align:left;padding:10px 12px;color:var(--klz-faint);font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--klz-border);white-space:nowrap}
+.klz-batch-table td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.05);font-family:var(--klz-mono);font-variant-numeric:tabular-nums;color:var(--klz-text);word-break:break-all;vertical-align:top}
+.klz-batch-table tr:last-child td{border-bottom:0}
+.klz-batch-table tbody tr:hover td{background:rgba(255,255,255,.03)}
+.klz-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.klz-tab{background:transparent;border:1px solid transparent;color:var(--klz-muted);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:600;cursor:pointer}
+.klz-tab:hover{color:#fff}
+.klz-tab[aria-selected="true"]{color:var(--klz-cyan);border-color:rgba(6,182,212,.45);background:rgba(6,182,212,.08)}
+.klz-snippet{display:flex;align-items:center;gap:12px;background:#0C0C0F;border:1px solid var(--klz-border);border-radius:14px;padding:14px 12px 14px 16px;margin-top:10px;min-width:0}
+.klz-snippet code{flex:1;min-width:0;font-family:var(--klz-mono);font-variant-numeric:tabular-nums;font-size:13px;color:#A5F3FC;word-break:break-all;line-height:1.6}
+@media (max-width:720px){.klz-tool{padding:12px;border-radius:16px}.klz-grid{grid-template-columns:1fr}.klz-highlights{grid-template-columns:1fr}.klz-live{gap:9px;padding-left:14px}.klz-live-label{letter-spacing:.08em}.klz-orow-label{flex-basis:92px}.klz-field{padding:14px}}
+</style>
+<div class="klz-tool">
+<div class="klz-live"><span id="klzLiveDot" class="klz-dot" aria-hidden="true"></span><span class="klz-live-label">LIVE UNIX TIME</span><button id="klzEpochNow" type="button" class="klz-live-digits" title="Click to copy" aria-label="Current Unix timestamp, click to copy">—</button><span id="klzEpochCopied" class="klz-live-copied" aria-live="polite"></span><span class="klz-live-actions"><button id="klzEpochPause" type="button" class="klz-icon-btn" aria-label="Pause live clock" aria-pressed="false" title="Pause"><svg id="klzPauseIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg><svg id="klzPlayIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M8 5.5v13l11-6.5z"></path></svg></button><button id="klzEpochCopy" type="button" class="klz-icon-btn" aria-label="Copy current Unix timestamp" title="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></span></div>
+<div class="klz-grid">
+<div class="klz-field"><label class="klz-label" for="epochInput">Timestamp</label><input id="epochInput" class="klz-input klz-mono" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="e.g. 1700000000"><div class="klz-row"><label class="klz-row-label" for="klzUnit">Unit</label><select id="klzUnit" class="klz-select"><option value="auto" selected>Auto-detect</option><option value="s">Seconds</option><option value="ms">Milliseconds</option><option value="us">Microseconds</option><option value="ns">Nanoseconds</option></select><span id="klzUnitHint" class="klz-hint" aria-live="polite"></span></div><div class="klz-presets" role="group" aria-label="Example timestamps"><button type="button" data-klz-preset="now" class="klz-pill">Now</button><button type="button" data-klz-preset="0" class="klz-pill">0</button><button type="button" data-klz-preset="1000000000" class="klz-pill">1B</button><button type="button" data-klz-preset="1700000000" class="klz-pill">1.7B</button><button type="button" data-klz-preset="2147483647" class="klz-pill">Max 32-bit</button></div><p id="klzEpochError" class="klz-error" aria-live="polite"></p></div>
+<div class="klz-field"><label class="klz-label" for="dateInput">Date and time</label><input id="dateInput" type="datetime-local" step="1" class="klz-input klz-mono"><div class="klz-row"><label class="klz-row-label" for="klzTz">Timezone</label><select id="klzTz" class="klz-select" style="flex:1"></select></div><p class="klz-hint" style="margin-top:14px">Updates as you type. Paste a timestamp anywhere on this page to convert it.</p><p id="klzDateError" class="klz-error" aria-live="polite"></p></div>
+</div>
+<div id="klzSummary" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"></div>
+<div id="timeOutput" class="klz-out"></div>
+<div class="klz-section"><h2>Batch converter</h2><p>Paste one timestamp per line. Seconds, milliseconds, microseconds and nanoseconds are detected automatically.</p><label class="klz-label" for="klzBatch" style="margin-top:14px">Timestamps, one per line</label><textarea id="klzBatch" rows="5" spellcheck="false" placeholder="1700000000&#10;1700000000000&#10;0" class="klz-textarea"></textarea><div class="klz-row"><button id="klzBatchCopy" type="button" class="klz-btn">Copy all results</button><button id="klzBatchCsv" type="button" class="klz-btn">Download CSV</button><span id="klzBatchMsg" class="klz-hint" aria-live="polite"></span></div><div id="klzBatchOut" class="klz-batch-wrap"></div></div>
+<div class="klz-section"><h2>Current Unix time in code</h2><div class="klz-tabs" role="tablist" aria-label="Code snippet language"><button type="button" role="tab" aria-selected="true" data-klz-snippet="js" class="klz-tab">JavaScript</button><button type="button" role="tab" aria-selected="false" data-klz-snippet="py" class="klz-tab">Python</button><button type="button" role="tab" aria-selected="false" data-klz-snippet="go" class="klz-tab">Go</button><button type="button" role="tab" aria-selected="false" data-klz-snippet="php" class="klz-tab">PHP</button></div><div class="klz-snippet"><code id="klzSnippetCode"></code><button id="klzSnippetCopy" type="button" class="klz-icon-btn" aria-label="Copy code snippet" title="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></div></div>
+</div></section><section class="max-w-4xl mx-auto py-8 border-t border-slate-200/80 dark:border-white/[0.08]"><h2 class="mt-4 text-2xl font-bold">What is a Unix timestamp?</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">A Unix timestamp is the number of seconds that have passed since 1 January 1970, 00:00:00 UTC. It is a single number that represents one exact moment in time, with no timezone or date format attached. Software uses it to store dates, compare times, and schedule events, because comparing two numbers is simpler and less error-prone than comparing date strings.</p><h2 class="mt-10 text-2xl font-bold">Seconds and milliseconds</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Timestamps come in two common sizes. A 10-digit number counts seconds — for example, 1700000000. A 13-digit number counts milliseconds, which are thousandths of a second — for example, 1700000000000. This tool treats a value of 10 digits or fewer as seconds and a longer value as milliseconds, and it shows both forms in the results, along with the ISO date.</p><h2 class="mt-10 text-2xl font-bold">How to use it</h2><ol class="mt-3 list-decimal space-y-2 pl-6 text-slate-600 dark:text-slate-400 leading-relaxed"><li>Paste a timestamp in the Timestamp box and and the date appears instantly as you type.</li><li>Or pick a date and time in the Date and time box and and the matching timestamp appears instantly.</li><li>The results show the date in ISO format, the value in seconds, and the value in milliseconds.</li></ol><h2 class="mt-10 text-2xl font-bold">A worked example</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">The timestamp 1700000000 is 14 November 2023, 22:13:20 UTC. In milliseconds the same moment is 1700000000000. If you paste either value into the tool, you get the same date back.</p><h2 class="mt-10 text-2xl font-bold">Unix timestamps in code</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Most languages can produce the current timestamp in one line:</p><pre class="mt-3 overflow-x-auto rounded-lg bg-slate-950 p-4 font-mono text-xs leading-relaxed text-cyan-300">JavaScript: Math.floor(Date.now() / 1000)
 Python:    int(time.time())
 PHP:        time()
 Shell:      date +%s
@@ -26,7 +107,7 @@ Java:       Instant.now().getEpochSecond()
 C#:         DateTimeOffset.UtcNow.ToUnixTimeSeconds()
 PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl font-bold">Where timestamps are used</h2><p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Timestamps appear in log files, database records, API responses, and authentication tokens. A <a href="/jwt-decoder/" class="font-semibold text-cyan-600 dark:text-cyan-400 hover:underline">JWT token</a>, for example, stores its expiry as a Unix timestamp in the exp claim — paste the token into the JWT decoder to read it. Because the value is a plain number, it sorts correctly, compares correctly, and works the same in every programming language.</p>
 <h2 class="mt-10 text-2xl font-bold">How to convert from a Unix timestamp to a date</h2>
-<p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">To convert from a Unix timestamp, paste the number into the Timestamp box above and click Convert timestamp. The tool reads 10-digit values as seconds and longer values as milliseconds, then shows the matching date in ISO format together with the seconds and milliseconds forms. To go the other way, pick a date and time in the second box and click Convert date — you get the Unix timestamp for that moment, ready to paste into code, a database, or an API request. Everything runs in your browser, so the values you paste never leave your device.</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">To convert from a Unix timestamp, paste the number into the Timestamp box above and and the result updates instantly. The tool reads 10-digit values as seconds and longer values as milliseconds, then shows the matching date in ISO format together with the seconds and milliseconds forms. To go the other way, pick a date and time in the second box — you get the Unix timestamp for that moment, ready to paste into code, a database, or an API request. Everything runs in your browser, so the values you paste never leave your device.</p>
 <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">A quick sanity check helps before you trust a conversion. Current timestamps in seconds start with 17 or 18 and have 10 digits; in milliseconds they have 13. If your converted date lands in 1970 or far in the future, the value was probably in the other unit — divide or multiply by 1,000 and convert again.</p>
 <h2 class="mt-10 text-2xl font-bold">Convert Linux time</h2>
 <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Linux time, Unix time, POSIX time, and epoch time are all the same count: seconds since 1 January 1970, 00:00:00 UTC. So to convert Linux time you use exactly the same tool — paste the value above. On a Linux terminal, <span class="font-mono text-sm">date +%s</span> prints the current timestamp, and <span class="font-mono text-sm">date -u -d @1700000000</span> converts a timestamp back to a UTC date. Log files on Linux servers almost always store this format, which is why converting it quickly matters when you are reading logs from a machine in another timezone.</p>
@@ -43,7 +124,7 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
 <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">A Unix timestamp itself has no timezone — it is one instant, the same everywhere on Earth. Timezones only appear when that instant is displayed as a date. The ISO result this tool shows ends in Z, meaning UTC. Your local date for the same timestamp can be a few hours earlier or later depending on where you are, and can even fall on the previous or next calendar day. When a converted date looks a few hours off, it is almost always a UTC-versus-local difference, not a wrong timestamp. For logs, APIs, and databases, store the timestamp or the UTC form; convert to local time only when showing it to a person.</p>
 <h2 class="mt-10 text-2xl font-bold">The year 2038 problem</h2>
 <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">Older systems stored timestamps in a signed 32-bit integer, which runs out at 2,147,483,647 — 19 January 2038, 03:14:07 UTC. After that moment a 32-bit value wraps around to a negative number, the same class of bug as Y2K. Modern 64-bit systems store timestamps in 64-bit integers, which last hundreds of billions of years, so the risk is limited to old embedded devices, legacy databases, and file formats that still use 32-bit fields. If you convert 2147483647 above, you can see the exact boundary.</p>
-<h2 class="mt-10 text-2xl font-bold">Frequently asked questions</h2><h3 class="mt-6 text-lg font-bold">What is the current Unix timestamp?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">The tool fills in the current timestamp when the page loads, so you can read it without typing anything. The live counter at the top of the page also ticks every second, with a copy button.</p><h3 class="mt-6 text-lg font-bold">How do I convert a Unix timestamp to a date?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Paste the timestamp into the Timestamp box and click Convert timestamp. A 10-digit value is read as seconds and a 13-digit value as milliseconds, and the matching date is shown in ISO format (UTC) with both unit forms.</p><h3 class="mt-6 text-lg font-bold">How do I convert a date to a Unix timestamp?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Pick the date and time in the Date and time box and click Convert date. The result shows the timestamp in seconds and milliseconds for that moment.</p><h3 class="mt-6 text-lg font-bold">What is epoch time?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Epoch time is another name for a Unix timestamp: the number of seconds since the Unix epoch, 1 January 1970, 00:00:00 UTC. Unix time, Linux time, and POSIX time all mean the same count.</p><h3 class="mt-6 text-lg font-bold">How do I get the current Unix timestamp in Linux?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Run date +%s in a terminal to print the current timestamp in seconds. To convert a timestamp back to a date on Linux, run date -u -d @1700000000, replacing the number with your value.</p><h3 class="mt-6 text-lg font-bold">Why is my converted date a few hours off?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">A timestamp is always in UTC. The date you pick in the date box is read in your local timezone, so the converted value can differ by your timezone offset. The ISO result in the output is in UTC.</p><h3 class="mt-6 text-lg font-bold">What is the difference between seconds and milliseconds?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Seconds count whole seconds since 1970 and fit in 10 digits. Milliseconds count thousandths of a second and fit in 13 digits. JavaScript’s Date.now() returns milliseconds, while most server languages return seconds.</p><h3 class="mt-6 text-lg font-bold">Can I convert a date before 1970?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Dates before 1 January 1970 have negative timestamps. The tool accepts negative numbers and converts them the same way.</p></section><script>
+<h2 class="mt-10 text-2xl font-bold">Frequently asked questions</h2><h3 class="mt-6 text-lg font-bold">What is the current Unix timestamp?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">The tool fills in the current timestamp when the page loads, so you can read it without typing anything. The live counter at the top of the page also ticks every second, with a copy button.</p><h3 class="mt-6 text-lg font-bold">How do I convert a Unix timestamp to a date?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Paste the timestamp into the Timestamp box and and the date appears instantly. A 10-digit value is read as seconds and a 13-digit value as milliseconds, and the matching date is shown in ISO format (UTC) with both unit forms.</p><h3 class="mt-6 text-lg font-bold">How do I convert a date to a Unix timestamp?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Pick the date and time in the Date and time box and the timestamp appears instantly. The result shows the timestamp in seconds and milliseconds for that moment.</p><h3 class="mt-6 text-lg font-bold">What is epoch time?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Epoch time is another name for a Unix timestamp: the number of seconds since the Unix epoch, 1 January 1970, 00:00:00 UTC. Unix time, Linux time, and POSIX time all mean the same count.</p><h3 class="mt-6 text-lg font-bold">How do I get the current Unix timestamp in Linux?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Run date +%s in a terminal to print the current timestamp in seconds. To convert a timestamp back to a date on Linux, run date -u -d @1700000000, replacing the number with your value.</p><h3 class="mt-6 text-lg font-bold">Why is my converted date a few hours off?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">A timestamp is always in UTC. The date you pick in the date box is read in your local timezone, so the converted value can differ by your timezone offset. The ISO result in the output is in UTC.</p><h3 class="mt-6 text-lg font-bold">What is the difference between seconds and milliseconds?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Seconds count whole seconds since 1970 and fit in 10 digits. Milliseconds count thousandths of a second and fit in 13 digits. JavaScript’s Date.now() returns milliseconds, while most server languages return seconds.</p><h3 class="mt-6 text-lg font-bold">Can I convert a date before 1970?</h3><p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Dates before 1 January 1970 have negative timestamps. The tool accepts negative numbers and converts them the same way.</p></section><script>
 (function () {
   var epochInput = document.getElementById('epochInput');
   var dateInput = document.getElementById('dateInput');
@@ -135,9 +216,12 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
   function copyText(text, btn) {
     function done() {
       if (!btn) return;
-      var old = btn.textContent;
-      btn.textContent = 'Copied';
-      setTimeout(function () { btn.textContent = old; }, 1500);
+      btn.classList.add('klz-copied');
+      var tag = document.createElement('span');
+      tag.className = 'klz-copied-tag';
+      tag.textContent = 'Copied';
+      btn.appendChild(tag);
+      setTimeout(function () { btn.classList.remove('klz-copied'); tag.remove(); }, 1500);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
@@ -153,42 +237,88 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
     try { document.execCommand('copy'); } catch (e) {}
     ta.remove();
   }
-  function resultCard(label, value) {
-    var card = document.createElement('div');
-    card.className = 'rounded-lg bg-slate-950 p-3';
-    var lab = document.createElement('span');
-    lab.className = 'text-xs text-slate-400';
-    lab.textContent = label;
-    var val = document.createElement('p');
-    val.className = 'mt-1 break-all font-mono text-xs text-cyan-300';
-    val.textContent = value;
+  function copyIcon() {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    var rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rect.setAttribute('x', '9'); rect.setAttribute('y', '9');
+    rect.setAttribute('width', '12'); rect.setAttribute('height', '12');
+    rect.setAttribute('rx', '2');
+    var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', 'M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1');
+    svg.appendChild(rect);
+    svg.appendChild(path);
+    return svg;
+  }
+  function copyButton(label, value) {
     var btn = document.createElement('button');
     btn.type = 'button';
-    btn.textContent = 'Copy';
+    btn.className = 'klz-icon-btn';
     btn.setAttribute('aria-label', 'Copy ' + label);
-    btn.className = 'mt-2 rounded-md border border-white/15 px-2 py-1 text-xs font-bold text-slate-300';
+    btn.title = 'Copy';
+    btn.appendChild(copyIcon());
     btn.addEventListener('click', function () { copyText(value, btn); });
+    return btn;
+  }
+  function highlightCard(label, value) {
+    var card = document.createElement('div');
+    card.className = 'klz-hcard';
+    var lab = document.createElement('div');
+    lab.className = 'klz-out-label';
+    lab.textContent = label;
+    var val = document.createElement('div');
+    val.className = 'klz-out-value';
+    val.textContent = value;
     card.appendChild(lab);
     card.appendChild(val);
-    card.appendChild(btn);
+    card.appendChild(copyButton(label, value));
     return card;
+  }
+  function outputRow(label, value) {
+    var row = document.createElement('div');
+    row.className = 'klz-orow';
+    var lab = document.createElement('span');
+    lab.className = 'klz-orow-label';
+    lab.textContent = label;
+    var val = document.createElement('span');
+    val.className = 'klz-orow-value';
+    val.textContent = value;
+    row.appendChild(lab);
+    row.appendChild(val);
+    row.appendChild(copyButton(label, value));
+    return row;
   }
   function renderResults(date) {
     var tz = tzSel.value || localTz();
     var seconds = Math.floor(date.getTime() / 1000);
-    var rows = [
+    var highlights = [
       ['UTC', date.toUTCString()],
-      ['Local (' + tz + ')', formatInTz(date, tz)],
-      ['ISO 8601', date.toISOString()],
-      ['RFC 2822', rfc2822(date)],
+      ['Local Time', formatInTz(date, tz) + ' (' + tz + ')'],
+      ['ISO 8601', date.toISOString()]
+    ];
+    var rows = [
       ['Relative', relative(date)],
-      ['Day of week', ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][date.getUTCDay()] + ' (UTC)'],
-      ['Day of year', String(dayOfYear(date)) + ' (UTC)'],
+      ['RFC 2822', rfc2822(date)],
+      ['Day of Week', ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][date.getUTCDay()] + ' (UTC)'],
+      ['Day of Year', String(dayOfYear(date)) + ' (UTC)'],
       ['Seconds', String(seconds)],
       ['Milliseconds', String(date.getTime())]
     ];
     out.textContent = '';
-    rows.forEach(function (r) { out.appendChild(resultCard(r[0], r[1])); });
+    var grid = document.createElement('div');
+    grid.className = 'klz-highlights';
+    highlights.forEach(function (r) { grid.appendChild(highlightCard(r[0], r[1])); });
+    out.appendChild(grid);
+    var list = document.createElement('div');
+    list.className = 'klz-rows';
+    rows.forEach(function (r) { list.appendChild(outputRow(r[0], r[1])); });
+    out.appendChild(list);
     if (summary) summary.textContent = 'Result: ' + date.toISOString() + ', ' + relative(date) + '.';
   }
   function dateInputValueInTz(date, tz) {
@@ -272,10 +402,6 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
   });
   epochInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); fromTimestamp(); } });
   dateInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); fromDate(); } });
-  var convertEpochBtn = document.getElementById('convertEpoch');
-  var convertDateBtn = document.getElementById('convertDate');
-  if (convertEpochBtn) convertEpochBtn.addEventListener('click', fromTimestamp);
-  if (convertDateBtn) convertDateBtn.addEventListener('click', fromDate);
   document.querySelectorAll('[data-klz-preset]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var v = btn.getAttribute('data-klz-preset');
@@ -292,18 +418,17 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
     var entries = lines.map(function (l) { return l.trim(); }).filter(function (l) { return l.length > 0; }).slice(0, 500);
     if (!entries.length) { if (batchMsg) batchMsg.textContent = ''; return; }
     var table = document.createElement('table');
-    table.className = 'w-full text-sm';
-    table.style.borderCollapse = 'collapse';
+    table.className = 'klz-batch-table';
     var head = document.createElement('tr');
     ['Timestamp', 'Unit', 'ISO 8601 (UTC)', 'UTC date', 'Seconds'].forEach(function (h) {
       var th = document.createElement('th');
       th.textContent = h;
-      th.style.textAlign = 'left';
-      th.style.padding = '8px';
-      th.style.borderBottom = '1px solid rgba(148,163,184,.4)';
       head.appendChild(th);
     });
-    table.appendChild(head);
+    var thead = document.createElement('thead');
+    thead.appendChild(head);
+    table.appendChild(thead);
+    var tbody = document.createElement('tbody');
     entries.forEach(function (line) {
       var parsed = parseTimestamp(line, 'auto');
       var tr = document.createElement('tr');
@@ -318,14 +443,11 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
       cells.forEach(function (c) {
         var td = document.createElement('td');
         td.textContent = c;
-        td.className = 'font-mono text-xs';
-        td.style.padding = '8px';
-        td.style.borderBottom = '1px solid rgba(148,163,184,.25)';
-        td.style.wordBreak = 'break-all';
         tr.appendChild(td);
       });
-      table.appendChild(tr);
+      tbody.appendChild(tr);
     });
+    table.appendChild(tbody);
     batchOut.appendChild(table);
     if (batchMsg) batchMsg.textContent = entries.length + (entries.length === 1 ? ' row' : ' rows') + ' converted.';
   }
@@ -353,6 +475,41 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
     if (batchMsg) batchMsg.textContent = 'CSV downloaded.';
   });
+  document.addEventListener('paste', function (e) {
+    var t = e.target;
+    if (t && t.closest && t.closest('input, textarea, select, [contenteditable]')) return;
+    var text = '';
+    if (e.clipboardData && e.clipboardData.getData) text = e.clipboardData.getData('text');
+    text = String(text || '').trim();
+    if (!/^-?\d+(\.\d+)?$/.test(text)) return;
+    e.preventDefault();
+    epochInput.value = text;
+    unitSel.value = 'auto';
+    fromTimestamp();
+    epochInput.focus();
+  });
+  var SNIPPETS = {
+    js: 'Math.floor(Date.now() / 1000)',
+    py: 'import time; int(time.time())',
+    go: 'time.Now().Unix()',
+    php: 'time()'
+  };
+  var snippetCode = document.getElementById('klzSnippetCode');
+  var snippetCopy = document.getElementById('klzSnippetCopy');
+  var snippetTabs = document.querySelectorAll('[data-klz-snippet]');
+  function setSnippet(key) {
+    if (snippetCode) snippetCode.textContent = SNIPPETS[key] || SNIPPETS.js;
+    snippetTabs.forEach(function (tab) {
+      tab.setAttribute('aria-selected', tab.getAttribute('data-klz-snippet') === key ? 'true' : 'false');
+    });
+  }
+  snippetTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { setSnippet(tab.getAttribute('data-klz-snippet')); });
+  });
+  if (snippetCopy) snippetCopy.addEventListener('click', function () {
+    copyText(snippetCode ? snippetCode.textContent : '', snippetCopy);
+  });
+  setSnippet('js');
   fillTimezones();
   epochInput.value = String(Math.floor(Date.now() / 1000));
   fromTimestamp();
@@ -372,13 +529,49 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
   var nowEl = document.getElementById('klzEpochNow');
   var copyBtn = document.getElementById('klzEpochCopy');
   var copiedEl = document.getElementById('klzEpochCopied');
+  var pauseBtn = document.getElementById('klzEpochPause');
+  var dot = document.getElementById('klzLiveDot');
+  var pauseIcon = document.getElementById('klzPauseIcon');
+  var playIcon = document.getElementById('klzPlayIcon');
+  var timer = null;
   function tick() { if (nowEl) nowEl.textContent = String(Math.floor(Date.now() / 1000)); }
-  tick();
-  setInterval(tick, 1000);
-  if (copyBtn && nowEl) copyBtn.addEventListener('click', function () {
+  function start() { tick(); timer = setInterval(tick, 1000); }
+  function copyNow(btn) {
+    if (!nowEl) return;
     var v = nowEl.textContent;
-    function done() { if (copiedEl) { copiedEl.textContent = 'Copied'; setTimeout(function () { copiedEl.textContent = ''; }, 1500); } }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(done).catch(function () {});
+    function done() {
+      if (copiedEl) { copiedEl.textContent = 'Copied'; setTimeout(function () { copiedEl.textContent = ''; }, 1500); }
+      if (btn && btn !== nowEl) {
+        btn.classList.add('klz-copied');
+        setTimeout(function () { btn.classList.remove('klz-copied'); }, 1500);
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(v).then(done).catch(function () { done(); });
+    } else { done(); }
+  }
+  start();
+  if (copyBtn) copyBtn.addEventListener('click', function () { copyNow(copyBtn); });
+  if (nowEl) nowEl.addEventListener('click', function () { copyNow(nowEl); });
+  if (pauseBtn) pauseBtn.addEventListener('click', function () {
+    if (timer) {
+      clearInterval(timer);
+      timer = null;
+      pauseBtn.setAttribute('aria-pressed', 'true');
+      pauseBtn.setAttribute('aria-label', 'Resume live clock');
+      pauseBtn.title = 'Play';
+      if (pauseIcon) pauseIcon.style.display = 'none';
+      if (playIcon) playIcon.style.display = '';
+      if (dot) dot.classList.add('klz-paused');
+    } else {
+      start();
+      pauseBtn.setAttribute('aria-pressed', 'false');
+      pauseBtn.setAttribute('aria-label', 'Pause live clock');
+      pauseBtn.title = 'Pause';
+      if (pauseIcon) pauseIcon.style.display = '';
+      if (playIcon) playIcon.style.display = 'none';
+      if (dot) dot.classList.remove('klz-paused');
+    }
   });
 })();
 </script></body></html>
