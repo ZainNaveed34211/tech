@@ -683,35 +683,87 @@ PostgreSQL: SELECT extract(epoch FROM now());</pre><h2 class="mt-10 text-2xl fon
   });
 })();
 </script><style>
-html{background:#0A1120}
-body{background-color:#0A1120!important;background-image:radial-gradient(900px 480px at 85% -120px,rgba(46,155,255,.14),rgba(46,155,255,0) 65%),radial-gradient(700px 500px at -160px 520px,rgba(46,155,255,.06),rgba(46,155,255,0) 65%)!important;color:#E8EEF7!important}
-header{background:rgba(10,17,32,.88)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;color:#E8EEF7}
-header nav a,header #mobileMenu a{color:#C7D3E6!important}
-header nav a:hover,header #mobileMenu a:hover{color:#2E9BFF!important}
-header button{background:#0E1626!important;border:1px solid rgba(255,255,255,.12)!important;color:#C7D3E6!important}
-header button:hover{color:#2E9BFF!important}
-html:not(.dark) #headerLogo{background:#F4F8FF;border-radius:10px;padding:3px 9px}
-header #mobileMenu a{border-color:rgba(255,255,255,.1)!important}
+main{max-width:1280px!important}
+main>section{max-width:1200px!important;width:100%}
+.klz-sub{max-width:780px}
 .klz-shell{background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:10px 0 6px!important;overflow-x:clip!important;overflow-y:visible!important}
-main section{border-top-color:rgba(255,255,255,.08)!important}
-main section h2,main section h3{color:#F4F8FF!important}
-main section p,main section li,main section td{color:#A9BAD0!important}
-main section strong{color:#E8EEF7!important}
-main section a{color:#5FB2FF!important}
-main section a:hover{color:#2E9BFF!important}
+#headerLogo{background:transparent!important;padding:0!important;border-radius:0!important}
+html.dark{background:#0A1120}
+html.dark body{background-color:#0A1120!important;background-image:radial-gradient(900px 480px at 85% -120px,rgba(46,155,255,.14),rgba(46,155,255,0) 65%),radial-gradient(700px 500px at -160px 520px,rgba(46,155,255,.06),rgba(46,155,255,0) 65%)!important;color:#E8EEF7!important}
+html.dark header{background:rgba(10,17,32,.88)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;color:#E8EEF7}
+html.dark header nav a,html.dark header #mobileMenu a{color:#C7D3E6!important}
+html.dark header nav a:hover,html.dark header #mobileMenu a:hover{color:#2E9BFF!important}
+html.dark header button{background:#0E1626!important;border:1px solid rgba(255,255,255,.12)!important;color:#C7D3E6!important}
+html.dark header button:hover{color:#2E9BFF!important}
+html.dark header #mobileMenu a{border-color:rgba(255,255,255,.1)!important}
+html.dark main section{border-top-color:rgba(255,255,255,.08)!important}
+html.dark main section h2,html.dark main section h3{color:#F4F8FF!important}
+html.dark main section p,html.dark main section li,html.dark main section td{color:#A9BAD0!important}
+html.dark main section strong{color:#E8EEF7!important}
+html.dark main section a{color:#5FB2FF!important}
+html.dark main section a:hover{color:#2E9BFF!important}
+html.dark main section table th{color:#E8EEF7!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+html.dark main section table td{border-bottom:1px solid rgba(255,255,255,.08)!important}
+html.dark main section table tr{border-bottom-color:rgba(255,255,255,.08)!important}
+html.dark main section pre{background:#0B1322!important;border:1px solid rgba(255,255,255,.08);color:#8FC6FF!important}
+html.dark main section .panel{background:#0E1626!important;border:1px solid rgba(255,255,255,.08)!important;color:#F4F8FF!important;box-shadow:none!important}
+html.dark main section .panel:hover{border-color:rgba(46,155,255,.55)!important}
+html.dark main section .panel span{color:#A9BAD0!important}
+html.dark main section .panel span:first-child{color:#F4F8FF!important}
+html.dark footer{background:rgba(7,12,22,.7)!important;border-top:1px solid rgba(255,255,255,.08)!important;color:#8FA2BB!important}
+html.dark footer p{color:#8FA2BB!important}
+html.dark footer p:first-child{color:#E8EEF7!important}
+html.dark footer a{color:#C7D3E6!important}
+html.dark footer a:hover{color:#2E9BFF!important}
+html:not(.dark){background:#F4F7FC}
+html:not(.dark) body{background-color:#F4F7FC!important;background-image:radial-gradient(900px 480px at 85% -120px,rgba(46,155,255,.12),rgba(46,155,255,0) 65%),radial-gradient(700px 500px at -160px 520px,rgba(46,155,255,.07),rgba(46,155,255,0) 65%)!important;color:#14213A!important}
+html:not(.dark) header{background:rgba(255,255,255,.9)!important;border-bottom:1px solid rgba(20,33,58,.1)!important;color:#14213A}
+html:not(.dark) header nav a,html:not(.dark) header #mobileMenu a{color:#40506B!important}
+html:not(.dark) header nav a:hover,html:not(.dark) header #mobileMenu a:hover{color:#0B76D6!important}
+html:not(.dark) header button{background:#EDF3FB!important;border:1px solid rgba(20,33,58,.14)!important;color:#40506B!important}
+html:not(.dark) header button:hover{color:#0B76D6!important}
+html:not(.dark) header #mobileMenu a{border-color:rgba(20,33,58,.12)!important}
+html:not(.dark) .klz-shell{color:#14213A}
+html:not(.dark) .klz-badge{background:rgba(46,155,255,.1);border-color:rgba(11,118,214,.3);color:#0B76D6}
+html:not(.dark) .klz-h1{color:#0E1B33}
+html:not(.dark) .klz-h1 .klz-blue{color:#0B76D6}
+html:not(.dark) .klz-sub{color:#4A5B76}
+html:not(.dark) .klz-tool{--klz-card:#FFFFFF;--klz-card2:#EDF3FB;--klz-border:rgba(20,33,58,.12);--klz-text:#14213A;--klz-muted:#4A5B76;--klz-faint:#6B7C96;--klz-blue:#0B76D6}
+html:not(.dark) .klz-live-digits{color:#0B76D6}
+html:not(.dark) .klz-live-digits:hover{color:#095FAE}
+html:not(.dark) .klz-icon-btn,html:not(.dark) .klz-pill,html:not(.dark) .klz-secondary,html:not(.dark) .klz-copy-btn,html:not(.dark) .klz-btn{background:#F4F8FF}
+html:not(.dark) .klz-icon-btn:hover{color:#0B76D6;border-color:rgba(11,118,214,.45)}
+html:not(.dark) .klz-label,html:not(.dark) .klz-common-head h2{color:#0E1B33}
+html:not(.dark) .klz-input{background:#FFFFFF;border-color:rgba(11,118,214,.45);color:#0E1B33;color-scheme:light}
+html:not(.dark) .klz-input::placeholder{color:#8A9BB5}
+html:not(.dark) .klz-select,html:not(.dark) .klz-textarea,html:not(.dark) .klz-snippet{background:#FFFFFF;border-color:rgba(20,33,58,.16);color:#14213A;color-scheme:light}
+html:not(.dark) .klz-helper{color:#5A6C88}
+html:not(.dark) .klz-clear{border-color:rgba(20,33,58,.18);background:#EDF3FB;color:#40506B}
+html:not(.dark) .klz-empty{background:rgba(46,155,255,.06);color:#4A5B76}
+html:not(.dark) .klz-error{color:#D92D4B}
+html:not(.dark) .klz-ccard-value{color:#0B76D6}
+html:not(.dark) .klz-out-value,html:not(.dark) .klz-orow-value{color:#14213A}
+html:not(.dark) .klz-orow:hover,html:not(.dark) .klz-batch-table tbody tr:hover td{background:#F0F6FF}
+html:not(.dark) .klz-snippet code{color:#0B4F8F}
+html:not(.dark) .klz-tab[aria-selected="true"]{background:rgba(46,155,255,.12);color:#0B76D6;border-color:rgba(11,118,214,.3)}
+html:not(.dark) main section{border-top-color:rgba(20,33,58,.1)!important}
+html:not(.dark) main section h2,html:not(.dark) main section h3{color:#0E1B33!important}
+html:not(.dark) main section p,html:not(.dark) main section li,html:not(.dark) main section td{color:#4A5B76!important}
+html:not(.dark) main section strong{color:#14213A!important}
+html:not(.dark) main section a{color:#0B76D6!important}
+html:not(.dark) main section table th{color:#14213A!important;border-bottom:1px solid rgba(20,33,58,.18)!important}
+html:not(.dark) main section table td{border-bottom:1px solid rgba(20,33,58,.1)!important}
+html:not(.dark) main section table tr{border-bottom-color:rgba(20,33,58,.1)!important}
+html:not(.dark) main section pre{background:#EDF3FB!important;border:1px solid rgba(20,33,58,.12);color:#0B4F8F!important}
+html:not(.dark) main section .panel{background:#FFFFFF!important;border:1px solid rgba(20,33,58,.12)!important;color:#0E1B33!important;box-shadow:none!important}
+html:not(.dark) main section .panel:hover{border-color:rgba(11,118,214,.5)!important}
+html:not(.dark) main section .panel span{color:#4A5B76!important}
+html:not(.dark) main section .panel span:first-child{color:#0E1B33!important}
+html:not(.dark) footer{background:rgba(255,255,255,.75)!important;border-top:1px solid rgba(20,33,58,.1)!important;color:#5A6C88!important}
+html:not(.dark) footer p{color:#5A6C88!important}
+html:not(.dark) footer p:first-child{color:#14213A!important}
+html:not(.dark) footer a{color:#40506B!important}
+html:not(.dark) footer a:hover{color:#0B76D6!important}
 main section table{min-width:540px}
-main section table th{color:#E8EEF7!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
-main section table td{border-bottom:1px solid rgba(255,255,255,.08)!important}
-main section table tr{border-bottom-color:rgba(255,255,255,.08)!important}
-main section pre{background:#0B1322!important;border:1px solid rgba(255,255,255,.08);color:#8FC6FF!important}
-main section .panel{background:#0E1626!important;border:1px solid rgba(255,255,255,.08)!important;color:#F4F8FF!important;box-shadow:none!important}
-main section .panel:hover{border-color:rgba(46,155,255,.55)!important}
-main section .panel span{color:#A9BAD0!important}
-main section .panel span:first-child{color:#F4F8FF!important}
-footer{background:rgba(7,12,22,.7)!important;border-top:1px solid rgba(255,255,255,.08)!important;color:#8FA2BB!important}
-footer p{color:#8FA2BB!important}
-footer p:first-child{color:#E8EEF7!important}
-footer a{color:#C7D3E6!important}
-footer a:hover{color:#2E9BFF!important}
 </style>
 </body></html>
